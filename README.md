@@ -1,4 +1,4 @@
-I’m a software engineer in Berlin with eight years of experience, mostly in backend and research software, and an MSc in Applied Mathematics. I built BoreTHM, an open-source geothermal drilling model, and tested its temperature forecasts blind against field data. I’ve also contributed fixes to Mozilla’s UniFFI, Qdrant, and PyPSA-Eur.
+I’m a software engineer in Berlin, mostly in backend and research software. Math background (MSc Applied Mathematics 2011). I built BoreTHM, an open-source geothermal drilling model, and tested its temperature forecasts blind against field data. I’ve also contributed fixes to Mozilla’s UniFFI, Qdrant, and PyPSA-Eur.
 
 You can reach me at [liam.daniel.ocallaghan@gmail.com](mailto:liam.daniel.ocallaghan@gmail.com) or on [LinkedIn](https://www.linkedin.com/in/ldocallaghan).
 
