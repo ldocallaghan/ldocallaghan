@@ -26,4 +26,4 @@ I extracted [misclosure](https://github.com/ldocallaghan/misclosure) from those 
 
 ### How I work
 
-I wrote the specifications and verified the results myself. AI coding tools handled much of the implementation under my direction.
+AI coding tools handle much of the implementation under my direction. I write specifications and verify results myself. I spent many years coding everything by hand, and this new workflow relies on what I learned doing that.
